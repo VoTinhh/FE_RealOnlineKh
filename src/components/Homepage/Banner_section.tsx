@@ -9,7 +9,7 @@ const Banner_section = () => {
     seconds: 99,
   });
 
-  // Dummy banner data - bạn có thể thay thế bằng ảnh thật
+
   const banners = [
     {
       id: 1,
