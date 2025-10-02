@@ -1,0 +1,30 @@
+.highlight-section {
+  margin-top: 20px;
+}
+
+.highlight-section h3 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.highlight-section p,
+.extended-content p {
+  font-size: 0.9em;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+/* Link xem thêm */
+.view-more-link {
+  display: inline-block;
+  font-size: 0.9em;
+  font-weight: bold;
+  color: #007bff;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.view-more-link:hover {
+  color: #0056b3;
+}
